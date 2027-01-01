@@ -62,13 +62,13 @@
     <p>If you are signed in to iCloud, your journal and settings can sync between your own devices through your private iCloud database (Apple CloudKit). We cannot read or access your iCloud data.</p>
 
     <h3>Coffee cup photos</h3>
-    <p>For a coffee cup symbol reading, the photo you take is sent, with your permission for AI processing, through our server to the AI model to produce the reading. Photos are not stored on our server.</p>
+    <p>For a coffee cup symbol reading, the photo you take is sent, with your permission for AI processing, through our server to the AI model to produce the reading. Photos are not stored on our server. So that the same photo is never charged twice, our server keeps a fingerprint (hash) of the photo and the resulting reading for 24 hours, linked to a random device identifier, then deletes them.</p>
 
     <h3>My people (saved persons)</h3>
     <p>You can save people close to you (first name, relationship and, if you wish, birth data) on your device. When you mention a saved person in a chat with Nyx, only these details are sent with your message, to personalize the reply. Saving people is optional.</p>
 
     <h3>Invite a friend</h3>
-    <p>When you invite a friend, the name and birth data you choose to share are encrypted on your device (AES-GCM). The key is only in the link you send (after the “#”), which our server never receives. Our server stores only the encrypted content for 7 days so your friend can open it, then deletes it. To prevent abuse of referral credits, our server keeps a count linked to a random device identifier (not your name or Apple ID).</p>
+    <p>When you invite a friend, the name and birth data you choose to share are encrypted on your device (AES-GCM). The key is only in the link you send (after the “#”), which our server never receives. Our server stores only the encrypted content (and your friend's encrypted reply, if any) for 7 days so your friend can open it, then deletes it. To prevent abuse of referral credits, our server keeps a count linked to a random device identifier (not your name or Apple ID).</p>
 
     <h3>Reminders, Calendar and Photos</h3>
     <p>If you ask Nyx to remind you of something, nothing is created until you confirm. You choose a local notification, an entry in Apple Reminders, or an event in Apple Calendar. LuNyx asks for Reminders or Calendar access only when you pick that option; Calendar access is write-only, and we never read your existing events. Saving a wallpaper asks for add-only access to Photos. These entries stay in Apple's apps on your device; we do not receive them.</p>
@@ -83,7 +83,7 @@
     <p>Reading-ready reminders, intention reminders and reminders you set with Nyx are local notifications scheduled on your device.</p>
 
     <h3>Deleting your data</h3>
-    <p>In the app, Settings → <strong>Delete all my data</strong> permanently removes your journal, chats, answers and profile from your device and turns off AI permission (credits you bought are kept). Deleting the app also removes your content from your device. Our server does not keep the text of your requests or a profile of you. Invitation content is deleted automatically after 7 days; usage counters hold no content. To ask us to erase them sooner, write to us. Questions: <a href="mailto:serhatg@luapps.app">serhatg@luapps.app</a>.</p>
+    <p>In the app, Settings → <strong>Delete all my data</strong> permanently removes your journal, chats, answers and profile from your device and turns off AI permission (credits you bought are kept). Deleting the app also removes your content from your device. Our server does not keep the text of your requests or a profile of you. Invitation content is deleted automatically after 7 days and cup readings after 24 hours; usage counters hold no content. To ask us to erase them sooner, write to us. Questions: <a href="mailto:serhatg@luapps.app">serhatg@luapps.app</a>.</p>
 
     <h3>Important note</h3>
     <p>LuNyx offers reflective, symbolic guidance for entertainment and self-reflection. It does not provide medical, legal or financial advice.</p>
@@ -118,13 +118,13 @@
     <p>iCloud'a giriş yaptıysan günlüğün ve ayarların, özel iCloud veritabanın (Apple CloudKit) üzerinden kendi cihazların arasında eşitlenebilir. iCloud verilerini okuyamayız, erişemeyiz.</p>
 
     <h3>Kahve fincanı fotoğrafları</h3>
-    <p>Fincan sembolü okuması için çektiğin fotoğraf, yapay zekâ izni verdiysen, okumayı üretmek üzere sunucumuz üzerinden yapay zekâ modeline gönderilir. Fotoğraflar sunucumuzda saklanmaz.</p>
+    <p>Fincan sembolü okuması için çektiğin fotoğraf, yapay zekâ izni verdiysen, okumayı üretmek üzere sunucumuz üzerinden yapay zekâ modeline gönderilir. Fotoğraflar sunucumuzda saklanmaz. Aynı fotoğraf için iki kez ücret alınmasın diye sunucumuz fotoğrafın parmak izini (hash) ve çıkan okumayı, rastgele bir cihaz kimliğine bağlı olarak 24 saat tutar, sonra siler.</p>
 
     <h3>Kişilerim (kayıtlı kişiler)</h3>
     <p>Yakınlarını (ad, yakınlık ve istersen doğum bilgisi) cihazına kaydedebilirsin. Nyx ile sohbette kayıtlı bir kişiden söz ettiğinde, yanıtı kişiselleştirmek için mesajınla birlikte yalnızca bu bilgiler gönderilir. Kişi kaydetmek isteğe bağlıdır.</p>
 
     <h3>Arkadaşını davet et</h3>
-    <p>Bir arkadaşını davet ettiğinde paylaşmayı seçtiğin ad ve doğum bilgisi cihazında şifrelenir (AES-GCM). Anahtar yalnızca gönderdiğin bağlantının “#” işaretinden sonraki kısmındadır; sunucumuz bu kısmı hiç almaz. Sunucumuz, arkadaşın açabilsin diye yalnızca şifreli içeriği 7 gün saklar, sonra siler. Davet kredilerinin kötüye kullanımını önlemek için sunucumuz rastgele bir cihaz kimliğine bağlı bir sayaç tutar (adın ya da Apple kimliğin değil).</p>
+    <p>Bir arkadaşını davet ettiğinde paylaşmayı seçtiğin ad ve doğum bilgisi cihazında şifrelenir (AES-GCM). Anahtar yalnızca gönderdiğin bağlantının “#” işaretinden sonraki kısmındadır; sunucumuz bu kısmı hiç almaz. Sunucumuz, arkadaşın açabilsin diye yalnızca şifreli içeriği (varsa arkadaşının şifreli yanıtıyla birlikte) 7 gün saklar, sonra siler. Davet kredilerinin kötüye kullanımını önlemek için sunucumuz rastgele bir cihaz kimliğine bağlı bir sayaç tutar (adın ya da Apple kimliğin değil).</p>
 
     <h3>Anımsatıcılar, Takvim ve Fotoğraflar</h3>
     <p>Nyx'ten bir şeyi hatırlatmasını istediğinde, sen onaylamadan hiçbir şey oluşturulmaz. Yerel bildirim, Apple Anımsatıcılar kaydı ya da Apple Takvim etkinliği arasından sen seçersin. LuNyx, Anımsatıcılar veya Takvim iznini yalnızca o seçeneği seçtiğinde ister; Takvim izni yalnızca yazma iznidir, mevcut etkinliklerini asla okumayız. Duvar kâğıdı kaydetmek, Fotoğraflar'a yalnızca ekleme izni ister. Bu kayıtlar cihazındaki Apple uygulamalarında kalır; bize gelmez.</p>
@@ -139,7 +139,7 @@
     <p>"Yanıt hazır", niyet ve Nyx ile kurduğun hatırlatmalar cihazında kurulan yerel bildirimlerdir.</p>
 
     <h3>Verini silme</h3>
-    <p>Uygulamada Ayarlar → <strong>Tüm verilerimi sil</strong>, günlüğünü, sohbetlerini, yanıtlarını ve profilini cihazından kalıcı olarak siler ve yapay zekâ iznini kapatır (satın aldığın krediler korunur). Uygulamayı silmek de içeriğini cihazından kaldırır. Sunucumuz isteklerinin metnini ya da senin hakkında bir profil tutmaz. Davet içeriği 7 gün sonra kendiliğinden silinir; kullanım sayaçları içerik taşımaz. Daha önce silinmesini istersen bize yaz. Soruların için: <a href="mailto:serhatg@luapps.app">serhatg@luapps.app</a>.</p>
+    <p>Uygulamada Ayarlar → <strong>Tüm verilerimi sil</strong>, günlüğünü, sohbetlerini, yanıtlarını ve profilini cihazından kalıcı olarak siler ve yapay zekâ iznini kapatır (satın aldığın krediler korunur). Uygulamayı silmek de içeriğini cihazından kaldırır. Sunucumuz isteklerinin metnini ya da senin hakkında bir profil tutmaz. Davet içeriği 7 gün, fincan okumaları 24 saat sonra kendiliğinden silinir; kullanım sayaçları içerik taşımaz. Daha önce silinmesini istersen bize yaz. Soruların için: <a href="mailto:serhatg@luapps.app">serhatg@luapps.app</a>.</p>
 
     <h3>Önemli not</h3>
     <p>LuNyx; eğlence ve öz-düşünüm amaçlı, sembolik ve yansıtıcı rehberlik sunar. Tıbbi, hukuki veya finansal tavsiye vermez.</p>
